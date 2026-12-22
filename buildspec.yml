@@ -1,0 +1,13 @@
+version: 0.2
+
+phases:
+  build:
+    commands:
+      - echo "Starting build..."
+      - echo "Running application validation..."
+      - test -f index.html
+      - echo "Build completed successfully!"
+
+artifacts:
+  files:
+    - '**/*'
